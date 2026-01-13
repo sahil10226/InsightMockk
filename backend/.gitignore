@@ -1,0 +1,10 @@
+# Ignore VS Code settings
+.vscode/
+
+# Ignore Secrets (Recursively in any folder)
+**/.env
+
+# Ignore Python junk (Recursively)
+**/__pycache__/
+**/venv/
+**/.venv/
